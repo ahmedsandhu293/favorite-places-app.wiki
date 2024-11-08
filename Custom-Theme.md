@@ -1,4 +1,4 @@
-Typography
+# Typography
 
-Font Family
-Font Size
+## Font Family
+## Font Size
