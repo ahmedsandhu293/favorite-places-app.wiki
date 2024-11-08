@@ -1,11 +1,11 @@
-## Text Alignment
+## Text Alignment 
 
-| Class         | CSS Property             | Value            |
+| Class         | React Native Property   | Value            |
 |---------------|--------------------------|------------------|
-| `textCenter`  | `text-align`             | `center`         |
-| `textJustify` | `text-align`             | `justify`        |
-| `textLeft`    | `text-align`             | `left`           |
-| `textRight`   | `text-align`             | `right`          |
+| `textCenter`  | `textAlign`             | `center`         |
+| `textJustify` | `textAlign`             | `justify`        |
+| `textLeft`    | `textAlign`             | `left`           |
+| `textRight`   | `textAlign`             | `right`          |
 
 ---
 
