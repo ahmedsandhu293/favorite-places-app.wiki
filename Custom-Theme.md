@@ -1,7 +1,7 @@
 # Sidebar
 
 ## Getting Started
-- [Font Size](Font Size)
+- [Home](Home)
 - [Introduction](Introduction)
 - [Installation](Installation)
 - [Quick Start](Quick-Start)
@@ -13,6 +13,7 @@
 
 ## Components
 - [Typography Classes](Typography-Classes)
+  - [Font Size](Font-Size) <!-- Link to the Font Size page -->
   - [text-xs](Typography-Classes#text-xs)
   - [text-sm](Typography-Classes#text-sm)
   - [text-base](Typography-Classes#text-base)
