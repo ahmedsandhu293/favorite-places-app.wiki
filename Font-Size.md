@@ -1,7 +1,5 @@
 Utilities for controlling the font size of an element.
 
-# Typography Classes
-
 ## Properties
 
 | Class       | Font Size               | Line Height           |
