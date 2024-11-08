@@ -1,4 +1,4 @@
-## Line Height Properties (React Native)
+## Line Height Properties
 
 | Class         | React Native Property    | Value            |
 |---------------|--------------------------|------------------|
