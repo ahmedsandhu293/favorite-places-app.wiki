@@ -41,5 +41,13 @@ These classes apply different font weights, allowing for a variety of text style
 ## Example Usage
 
 ```javascript
-<Text style={[fonts.fontBold]}>Font Bold</Text>
+import { useTheme } from '~/src/theme/ThemeContext';
+
+const index = ()=>{
+ const { fonts } = useTheme();
+ return(
+  <View>
+   <Text style={[fonts.fontBold]}>Hello World!</Text>
+  </View>
+)}
 
