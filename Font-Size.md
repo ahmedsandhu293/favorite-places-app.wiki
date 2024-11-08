@@ -20,3 +20,9 @@
 | `text32`    | font-size: 32px;              |
 | `text36`    | font-size: 36px;              |
 | `text38`    | font-size: 38px;              |
+
+
+## Example Usage
+
+```javascript
+<Text style={[fonts.text20]}>Hello</Text>
