@@ -1,19 +1,19 @@
-## Line Height Properties
+## Line Height Properties (React Native)
 
-| Class         | Line Height    |
-|---------------|----------------|
-| `lineHeight14`| line-height: 14px;  |
-| `lineHeight16`| line-height: 16px;  |
-| `lineHeight17`| line-height: 17px;  |
-| `lineHeight20`| line-height: 20px;  |
-| `lineHeight22`| line-height: 22px;  |
-| `lineHeight24`| line-height: 24px;  |
-| `lineHeight25`| line-height: 25px;  |
-| `lineHeight26`| line-height: 26px;  |
-| `lineHeight28`| line-height: 28px;  |
-| `lineHeight31`| line-height: 31px;  |
-| `lineHeight32`| line-height: 32px;  |
-| `lineHeight36`| line-height: 36px;  |
+| Class         | React Native Property    | Value            |
+|---------------|--------------------------|------------------|
+| `lineHeight14`| `lineHeight`             | `14`             |
+| `lineHeight16`| `lineHeight`             | `16`             |
+| `lineHeight17`| `lineHeight`             | `17`             |
+| `lineHeight20`| `lineHeight`             | `20`             |
+| `lineHeight22`| `lineHeight`             | `22`             |
+| `lineHeight24`| `lineHeight`             | `24`             |
+| `lineHeight25`| `lineHeight`             | `25`             |
+| `lineHeight26`| `lineHeight`             | `26`             |
+| `lineHeight28`| `lineHeight`             | `28`             |
+| `lineHeight31`| `lineHeight`             | `31`             |
+| `lineHeight32`| `lineHeight`             | `32`             |
+| `lineHeight36`| `lineHeight`             | `36`             |
 
 ---
 
