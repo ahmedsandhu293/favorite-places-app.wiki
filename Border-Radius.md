@@ -25,3 +25,18 @@
 | `borderRadius15`     | borderRadius: wp('15%')                |
 | `borderRadius16`     | borderRadius: wp('16%')                |
 | `borderRadius50`     | borderRadius: wp('50%')                |
+
+---
+
+## Example Usage
+
+```javascript
+import {Pressable, Text} from 'react-native';
+import { CSS } from '~/src/theme/styles';
+
+const index = ()=>{
+ return(
+  <Pressable style={[CSS.goldenBorder, CSS.borderW1, CSS.borderRadius5]}>
+   <Text>Hello World!</Text>
+  </Pressable>
+)}
