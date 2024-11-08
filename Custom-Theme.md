@@ -34,7 +34,7 @@ The `useTheme` hook retrieves the current theme values from `ThemeContext`, incl
 ## Dependencies
 - **`useColorScheme`** from `react-native`: Detects the device’s color scheme and adapts the theme accordingly.
 - **`useThemeStore`** from Zustand (`~/src/theme/zustand`): Manages theme state and allows switching between themes.
-- **`getThemeColors`** from `~core/actions/AppAction`: Fetches color settings dynamically.
+- **`getThemeColors`** frnom `~core/actions/AppAction`: Fetches color settings dynamically.
 - **`Typography`**: Manages typography styles.
 - **`CSS`** from `~/src/theme/styles`: Provides a custom CSS configuration, including width, height, gap, layout, and flexbox utilities for consistent design.
 
@@ -52,27 +52,6 @@ The `useTheme` hook retrieves the current theme values from `ThemeContext`, incl
 4. **Theme Access**  
    `ThemeProvider` provides `themeData` to all wrapped components, making `fonts`, `colors`, and `CSS` accessible through `useTheme`.
 
-## Example Usage
-In any component, you can use `useTheme` to retrieve `fonts`, `colors`, and you can import CSS utilities for consistent styling.
-
-
-```javascript
-import React from 'react';
-import { Text, View } from 'react-native';
-import { useTheme } from '~/src/theme/ThemeProvider';
-import { CSS } from '~/src/theme/styles';
-
-const SampleComponent = () => {
-  const { fonts} = useTheme();
-
-  return (
-    <View>
-      <Text style={[fonts.text20, CSS.colorBlack]}>Hello, World!</Text>
-    </View>
-  );
-};
-
----
 - [Flex Box](Flex-Box)
   - [Flex](Flex) 
   - [Flex Grow](Flex-Grow) 
@@ -110,4 +89,26 @@ const SampleComponent = () => {
 - [Size](Size)
 
 - [Gap](Gap)
+
+
+
+## Example Usage
+In any component, you can use `useTheme` to retrieve `fonts`, `colors`, and you can import CSS utilities for consistent styling.
+
+
+```javascript
+import React from 'react';
+import { Text, View } from 'react-native';
+import { useTheme } from '~/src/theme/ThemeProvider';
+import { CSS } from '~/src/theme/styles';
+
+const SampleComponent = () => {
+  const { fonts} = useTheme();
+
+  return (
+    <View>
+      <Text style={[fonts.text20, CSS.colorBlack]}>Hello, World!</Text>
+    </View>
+  );
+};
 
