@@ -2,4 +2,5 @@
 - [Typography Classes](Typography-Classes)
   - [Font Size](Font-Size) 
   - [Font Weight](Font-Weight) 
+  - [Line Height](Line-Height) 
 
