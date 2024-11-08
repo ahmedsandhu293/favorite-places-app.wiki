@@ -1,7 +1,7 @@
 # Sidebar
 
 ## Getting Started
-- [Home](Font Size)
+- [Font Size](Font Size)
 - [Introduction](Introduction)
 - [Installation](Installation)
 - [Quick Start](Quick-Start)
