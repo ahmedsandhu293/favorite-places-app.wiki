@@ -15,6 +15,7 @@
 ## Example Usage
 
 ```javascript
+import {View, Text} from 'react-native';
 import { CSS } from '~/src/theme/styles';
 
 const index = ()=>{
