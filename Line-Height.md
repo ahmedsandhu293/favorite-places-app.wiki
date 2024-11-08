@@ -25,5 +25,7 @@ import { useTheme } from '~/src/theme/ThemeContext';
 const index = ()=>{
  const { fonts } = useTheme();
  return(
-  <Text style={[fonts.lineHeight28]}>Hello World!</Text>
+  <View>
+   <Text style={[fonts.lineHeight28]}>Hello World!</Text>
+  </View>
 )}
