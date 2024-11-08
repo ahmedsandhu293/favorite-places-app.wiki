@@ -4,6 +4,7 @@
   - [Flex Grow](Flex-Grow) 
   - [Flex Direction](Flex-Direction) 
   - [Align Items](Align-Items) 
+  - [Align Self](Align-Self) 
   - [Justify Content](Justify-Content) 
 
 - [Typography Classes](Typography-Classes)
