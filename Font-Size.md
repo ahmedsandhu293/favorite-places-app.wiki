@@ -2,24 +2,24 @@
 
 | Class       | Font Size                    |
 |-------------|------------------------------|
-| `text12`    | font-size: 12px;              |
-| `text14`    | font-size: 14px;              |
-| `text16`    | font-size: 16px;              |
-| `text16_5`  | font-size: 16.5px;            |
-| `text17`    | font-size: 17px;              |
-| `text17_2`  | font-size: 17.2px;            |
-| `text18`    | font-size: 18px;              |
-| `text19`    | font-size: 19px;              |
-| `text19_2`  | font-size: 19.2px;            |
-| `text20`    | font-size: 20px;              |
-| `text22`    | font-size: 22px;              |
-| `text24`    | font-size: 24px;              |
-| `text28`    | font-size: 28px;              |
-| `text30`    | font-size: 30px;              |
-| `text31`    | font-size: 31px;              |
-| `text32`    | font-size: 32px;              |
-| `text36`    | font-size: 36px;              |
-| `text38`    | font-size: 38px;              |
+| `text12`    | fontSize: 12,                 |
+| `text14`    | fontSize: 14,                 |
+| `text16`    | fontSize: 16,                 |
+| `text16_5`  | fontSize: 16.5,               |
+| `text17`    | fontSize: 17,                 |
+| `text17_2`  | fontSize: 17.2,               |
+| `text18`    | fontSize: 18,                 |
+| `text19`    | fontSize: 19,                 |
+| `text19_2`  | fontSize: 19.2,               |
+| `text20`    | fontSize: 20,                 |
+| `text22`    | fontSize: 22,                 |
+| `text24`    | fontSize: 24,                 |
+| `text28`    | fontSize: 28,                 |
+| `text30`    | fontSize: 30,                 |
+| `text31`    | fontSize: 31,                 |
+| `text32`    | fontSize: 32,                 |
+| `text36`    | fontSize: 36,                 |
+| `text38`    | fontSize: 38,                 |
 
 ---
 
