@@ -6,3 +6,5 @@
   - [Text Color](Text-Color) 
   - [Text Align](Text-Align)
 
+- [Background Colors](Background-Colors)
+
