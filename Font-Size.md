@@ -21,8 +21,17 @@
 | `text36`    | font-size: 36px;              |
 | `text38`    | font-size: 38px;              |
 
+---
 
 ## Example Usage
 
 ```javascript
-<Text style={[fonts.text20]}>Hello</Text>
+import { useTheme } from '~/src/theme/ThemeContext';
+
+const index = ()=>{
+ const { fonts } = useTheme();
+ return(
+  <View>
+   <Text style={[fonts.text20]}>Hello World!</Text>
+  </View>
+)}
