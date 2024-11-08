@@ -1,19 +1,22 @@
-Utilities for controlling the font size of an element.
-
 ## Properties
 
-| Class       | Font Size               | Line Height           |
-|-------------|--------------------------|------------------------|
-| `text-xs`   | font-size: 0.75rem; /* 12px */  | line-height: 1rem; /* 16px */  |
-| `text-sm`   | font-size: 0.875rem; /* 14px */ | line-height: 1.25rem; /* 20px */|
-| `text-base` | font-size: 1rem; /* 16px */     | line-height: 1.5rem; /* 24px */ |
-| `text-lg`   | font-size: 1.125rem; /* 18px */ | line-height: 1.75rem; /* 28px */|
-| `text-xl`   | font-size: 1.25rem; /* 20px */  | line-height: 1.75rem; /* 28px */|
-| `text-2xl`  | font-size: 1.5rem; /* 24px */   | line-height: 2rem; /* 32px */   |
-| `text-3xl`  | font-size: 1.875rem; /* 30px */ | line-height: 2.25rem; /* 36px */|
-| `text-4xl`  | font-size: 2.25rem; /* 36px */  | line-height: 2.5rem; /* 40px */ |
-| `text-5xl`  | font-size: 3rem; /* 48px */     | line-height: 1;                 |
-| `text-6xl`  | font-size: 3.75rem; /* 60px */  | line-height: 1;                 |
-| `text-7xl`  | font-size: 4.5rem; /* 72px */   | line-height: 1;                 |
-| `text-8xl`  | font-size: 6rem; /* 96px */     | line-height: 1;                 |
-| `text-9xl`  | font-size: 8rem; /* 128px */    | line-height: 1;                 |
+| Class       | Font Size                    |
+|-------------|------------------------------|
+| `text12`    | font-size: 12px;              |
+| `text14`    | font-size: 14px;              |
+| `text16`    | font-size: 16px;              |
+| `text16_5`  | font-size: 16.5px;            |
+| `text17`    | font-size: 17px;              |
+| `text17_2`  | font-size: 17.2px;            |
+| `text18`    | font-size: 18px;              |
+| `text19`    | font-size: 19px;              |
+| `text19_2`  | font-size: 19.2px;            |
+| `text20`    | font-size: 20px;              |
+| `text22`    | font-size: 22px;              |
+| `text24`    | font-size: 24px;              |
+| `text28`    | font-size: 28px;              |
+| `text30`    | font-size: 30px;              |
+| `text31`    | font-size: 31px;              |
+| `text32`    | font-size: 32px;              |
+| `text36`    | font-size: 36px;              |
+| `text38`    | font-size: 38px;              |
