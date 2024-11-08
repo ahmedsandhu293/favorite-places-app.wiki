@@ -1,10 +1,12 @@
-| Class                    | Border Color                    |
-|--------------------------|----------------------------------|
-| `blueBorder`             | borderColor: Colors.blue         |
-| `pastelBlueBorder`       | borderColor: Colors.pastelblue   |
-| `lightGrayBlackBorder`   | borderColor: Colors.lightGrayBlackBorder |
-| `goldenBorder`           | borderColor: Colors.goldenBorder |
-| `errorBorder`            | borderColor: Colors.error        |
+| Class                  | Border Color                     |
+|------------------------|-----------------------------------|
+| `blueBorder`           | borderColor: Colors.blue          |
+| `pastelBlueBorder`     | borderColor: Colors.pastelblue    |
+| `lightGrayBlackBorder` | borderColor: Colors.lightGrayBlackBorder |
+| `goldenBorder`         | borderColor: Colors.goldenBorder  |
+| `errorBorder`          | borderColor: Colors.error         |
+| `blackBorder`          | borderColor: '#000'               |
+| `unFocusedBorder`      | borderColor: Colors.unFocusedBorder |
 
 
 ---
