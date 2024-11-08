@@ -19,5 +19,5 @@ const index = ()=>{
  return(
   <Pressable style={[CSS.goldenBorder, CSS.borderW1]}>
    <Text>Hello World!</Text>
-  </View>
+  </Pressable>
 )}
