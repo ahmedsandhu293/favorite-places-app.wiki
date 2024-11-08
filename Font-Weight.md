@@ -41,6 +41,7 @@ These classes apply different font weights, allowing for a variety of text style
 ## Example Usage
 
 ```javascript
+import {View, Text} from 'react-native';
 import { useTheme } from '~/src/theme/ThemeContext';
 
 const index = ()=>{
