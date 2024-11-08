@@ -3,4 +3,5 @@
   - [Font Size](Font-Size) 
   - [Font Weight](Font-Weight) 
   - [Line Height](Line-Height) 
+  - [Text Color](Text-Color) 
 
