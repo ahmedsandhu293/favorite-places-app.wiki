@@ -14,3 +14,16 @@
 | `lineHeight31`| line-height: 31px;  |
 | `lineHeight32`| line-height: 32px;  |
 | `lineHeight36`| line-height: 36px;  |
+
+---
+
+## Example Usage
+
+```javascript
+import { useTheme } from '~/src/theme/ThemeContext';
+
+const index = ()=>{
+ const { fonts } = useTheme();
+ return(
+  <Text style={[fonts.lineHeight28]}>Hello World!</Text>
+)}
