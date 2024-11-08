@@ -1,4 +1,11 @@
 ## Components
+- [Flex Box](Flex-Box)
+  - [Flex](Flex) 
+  - [Flex Grow](Flex-Grow) 
+  - [Flex Direction](Flex-Direction) 
+  - [Align Items](Align-Items) 
+  - [Justify Content](Justify-Content) 
+
 - [Typography Classes](Typography-Classes)
   - [Font Size](Font-Size) 
   - [Font Weight](Font-Weight) 
