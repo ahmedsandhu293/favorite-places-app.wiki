@@ -1,5 +1,5 @@
 ### [Font Family](#Font-Family)
-### [Font Size](#Font-Size)
+### [Font Size](Font-Size)
 ### [Font Smoothing](#Font-Smoothing)
 ### [Font Style](#Font-Style)
 ### [Font Weight](#Font-Weight)
